@@ -1,0 +1,8 @@
+private/
+local/
+evidence/
+.env*
+*.pdf
+*.xlsx
+*.docx
+*.zip
